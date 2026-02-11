@@ -21,5 +21,6 @@ urlpatterns = [
     path('admin/', admin.site.urls),
     path("books/", include("book_outlet.urls")),
     path("registration/", include("registration.urls")),
-    path('auth/', include('session.urls'))
+    path('auth/', include('session.urls')),
+    path('api/registration/',include('student.urls'))
 ]
